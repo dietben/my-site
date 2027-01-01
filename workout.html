@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#08090b">
+<title>Workout session · Life tracker</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="workout-session-page">
+<header class="session-header"><a href="./index.html#workouts">← Workout log</a><span id="session-sync">Starting…</span></header>
+<main>
+  <div id="session-loading" class="workout-card"><h1>Loading workout plan…</h1></div>
+  <section id="session-unavailable" class="workout-card" hidden><h1>Workout unavailable</h1><p id="session-error"></p><a href="./index.html#workouts">Return to the workout page</a></section>
+  <form id="workout-session-form" hidden>
+    <div class="session-title"><div><p class="eyebrow">WORKOUT SESSION</p><h1 id="session-plan-name"></h1></div><label>Date<input name="date" type="date" required></label></div>
+    <div id="session-exercises"></div>
+    <button type="button" id="add-session-exercise" data-action="add-exercise">Add exercise</button>
+    <label class="session-notes">Workout notes<input name="sessionNotes" placeholder="Optional notes for this workout"></label>
+    <div class="session-actions"><button id="save-session">Save workout</button><a class="quiet-button" href="./index.html#workouts">Cancel</a></div>
+    <p id="session-status" role="status" aria-live="polite"></p>
+  </form>
+</main>
+<script type="module" src="workout-session.js"></script>
+</body>
+</html>

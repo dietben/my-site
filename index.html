@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Life tracker</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="login">
+  <h1>Life tracker</h1>
+  <button id="signin">Sign in with Google</button>
+</div>
+<div id="app" hidden>
+  <nav><a href="#home">Home</a><a href="#homework">Homework</a><a href="#workouts">Workouts</a><a href="#budget">Budget</a><a id="settings-button" href="#settings" aria-label="Settings" title="Settings">⚙</a></nav>
+  <main></main>
+  <footer><span id="sync">Connecting</span><button id="export" class="quiet">Export backup</button><button id="signout" class="quiet">Sign out</button></footer>
+</div>
+<div id="toast" role="status" hidden></div>
+<script type="module" src="app.js"></script>
+</body>
+</html>
